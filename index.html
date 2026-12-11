@@ -9,6 +9,21 @@
 
     <title>業務委託マニュアル | しゅりっとプロダクション</title>
 
+    <script>
+        // 初回描画前に表示モードを適用
+        (() => {
+            let saved;
+            try {
+                saved = localStorage.getItem("schritt-scout-manual-theme");
+            } catch {}
+            const systemDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+            document.documentElement.dataset.theme =
+                saved === "dark" || saved === "light"
+                    ? saved
+                    : systemDark ? "dark" : "light";
+        })();
+    </script>
+
     <link rel="stylesheet" href="./style.css">
     <script src="./script.js" defer></script>
 </head>
@@ -28,9 +43,16 @@
             <p>TikTok LIVE / スカウトDM業務</p>
         </div>
 
-        <span class="header-label">
-            業務委託者向け
-        </span>
+        <div class="header-actions">
+            <span class="header-label">
+                業務委託者向け
+            </span>
+            <button type="button" id="themeToggle" class="theme-toggle"
+                    aria-label="ダークモードに切り替える" hidden>
+                <span id="themeIcon" aria-hidden="true">☾</span>
+                <span id="themeText">ダークモード</span>
+            </button>
+        </div>
     </div>
 </header>
 

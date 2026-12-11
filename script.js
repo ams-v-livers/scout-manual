@@ -674,7 +674,62 @@ function setupBackToTop() {
    初期化
 ======================================== */
 
+
+/* ========================================
+   表示モード切替・ブラウザー内保存
+======================================== */
+
+function setupThemeToggle() {
+    const root = document.documentElement;
+    const button = document.getElementById("themeToggle");
+    const icon = document.getElementById("themeIcon");
+    const label = document.getElementById("themeText");
+    if (!button || !icon || !label) return;
+
+    const key = "schritt-scout-manual-theme";
+    const media = window.matchMedia("(prefers-color-scheme: dark)");
+    let preference = null;
+
+    try {
+        const saved = localStorage.getItem(key);
+        if (saved === "light" || saved === "dark") preference = saved;
+    } catch {}
+
+    function applyTheme(theme) {
+        root.dataset.theme = theme;
+        const dark = theme === "dark";
+        icon.textContent = dark ? "☀" : "☾";
+        label.textContent = dark ? "ライトモード" : "ダークモード";
+        button.setAttribute("aria-label", label.textContent + "に切り替える");
+    }
+
+    applyTheme(preference || (media.matches ? "dark" : "light"));
+    button.hidden = false;
+
+    button.addEventListener("click", () => {
+        preference = root.dataset.theme === "dark" ? "light" : "dark";
+        applyTheme(preference);
+        try {
+            localStorage.setItem(key, preference);
+        } catch {
+            // 保存できない環境でも、現在のページでは切り替え可能
+        }
+    });
+
+    const handleSystemChange = event => {
+        if (!preference) applyTheme(event.matches ? "dark" : "light");
+    };
+
+    if (typeof media.addEventListener === "function") {
+        media.addEventListener("change", handleSystemChange);
+    } else if (typeof media.addListener === "function") {
+        media.addListener(handleSystemChange);
+    }
+}
+
 document.addEventListener("DOMContentLoaded", () => {
+
+    setupThemeToggle();
 
     createResources();
 
