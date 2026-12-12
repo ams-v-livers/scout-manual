@@ -16,7 +16,6 @@ const CONFIG = {
     "officialUrl": "https://www.tiktok.com/@schritt_pro",
     "officialXUrl": "https://x.com/schritt_pro",
     "officialHpUrl": "https://itto-jinzai.com/schrittoproduction.office/",
-    "iconUrl": "",
     "discordUrl": "https://discord.gg/UekywKvMfA"
 };
 
@@ -41,10 +40,6 @@ const RESOURCES = [
     {
         "key": "officialHpUrl",
         "label": "しゅりプロ公式HP（新規HP制作中）"
-    },
-    {
-        "key": "iconUrl",
-        "label": "選択用アイコン素材"
     },
     {
         "key": "discordUrl",
