@@ -39,7 +39,7 @@ const RESOURCES = [
     },
     {
         "key": "officialHpUrl",
-        "label": "しゅりプロ公式HP（新規HP制作中）"
+        "label": "公式HP (会社HP)"
     },
     {
         "key": "discordUrl",
