@@ -10,42 +10,17 @@
 ======================================== */
 
 const CONFIG = {
-
-    // Gmailアカウント作成
-    gmailUrl: "https://accounts.google.com/signup",
-
-    // TikTok LIVE バックステージ
-    backstageUrl: "",
-
-    // しゅりプロ公式TikTok
-    officialUrl: "",
-
-    // 選択用アイコン素材
-    iconUrl: "",
-
-    // スカウト送信履歴・重複確認
-    historyUrl: "",
-
-    // 日次実績管理シート
-    reportUrl: "",
-
-    // 検索タグ参考シート
-    tagUrl: "",
-
-    // スカウトDM文面参考
-    templateUrl: "",
-
-    // 返信文参考シート
-    replyUrl: "",
-
-    // 面談用Google Meet
-    meetAUrl: "",
-    meetBUrl: "",
-    meetBackupUrl: "",
-
-    // Discord業務用チャンネル
-    discordUrl: ""
-
+    "gmailUrl": "https://accounts.google.com/signup",
+    "backstageRegistrationUrl": "",
+    "backstageUrl": "https://live-backstage.tiktok.com/signup/",
+    "officialUrl": "https://www.tiktok.com/@schritt_pro",
+    "officialXUrl": "https://x.com/schritt_pro",
+    "officialHpUrl": "https://itto-jinzai.com/schrittoproduction.office/",
+    "iconUrl": "",
+    "meetAUrl": "https://meet.google.com/qnv-ptfp-dpq",
+    "meetBUrl": "https://meet.google.com/qvt-fuou-ugi",
+    "meetBackupUrl": "https://meet.google.com/rvw-wuhj-qkp",
+    "discordUrl": "https://discord.gg/UekywKvMfA"
 };
 
 
@@ -54,67 +29,42 @@ const CONFIG = {
 ======================================== */
 
 const RESOURCES = [
-
     {
-        key: "backstageUrl",
-        label: "TikTok LIVE バックステージ"
+        "key": "backstageUrl",
+        "label": "TikTok LIVE バックステージ"
     },
-
     {
-        key: "officialUrl",
-        label: "しゅりプロ公式TikTok"
+        "key": "officialUrl",
+        "label": "しゅりプロ公式TikTok"
     },
-
     {
-        key: "iconUrl",
-        label: "選択用アイコン素材"
+        "key": "officialXUrl",
+        "label": "しゅりプロ公式X"
     },
-
     {
-        key: "historyUrl",
-        label: "スカウト送信履歴・重複確認シート"
+        "key": "officialHpUrl",
+        "label": "しゅりプロ公式HP（新規HP制作中）"
     },
-
     {
-        key: "reportUrl",
-        label: "日次実績管理シート"
+        "key": "iconUrl",
+        "label": "選択用アイコン素材"
     },
-
     {
-        key: "tagUrl",
-        label: "検索タグ参考シート"
+        "key": "meetAUrl",
+        "label": "Google Meet / 船津"
     },
-
     {
-        key: "templateUrl",
-        label: "スカウトDM文面参考"
+        "key": "meetBUrl",
+        "label": "Google Meet / 新井"
     },
-
     {
-        key: "replyUrl",
-        label: "返信文参考シート"
+        "key": "meetBackupUrl",
+        "label": "Google Meet / 予備リンク"
     },
-
     {
-        key: "meetAUrl",
-        label: "Google Meet / 担当者 A"
-    },
-
-    {
-        key: "meetBUrl",
-        label: "Google Meet / 担当者 B"
-    },
-
-    {
-        key: "meetBackupUrl",
-        label: "Google Meet / 予備リンク"
-    },
-
-    {
-        key: "discordUrl",
-        label: "Discord業務用チャンネル"
+        "key": "discordUrl",
+        "label": "Discordサーバー"
     }
-
 ];
 
 
@@ -396,11 +346,11 @@ const CHECKLIST = [
 
     "検索タグ・対象判定・重複確認の方法を確認した",
 
-    "スカウトDM文面・送信アカウントリンクの記録方法を確認した",
+    "DMテンプレート・送信先の名前確認・トラッキングシートへの記録方法を確認した",
 
-    "日次実績の入力方法を確認した",
+    "スカウト管理シートの担当者プルダウンに名前を追加し、日次実績の入力方法を確認した",
 
-    "返信文参考・面談時の対応方法を確認した"
+    "あるある質問集・面談時の対応方法を確認した"
 
 ];
 

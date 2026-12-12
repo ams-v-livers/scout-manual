@@ -106,10 +106,6 @@
 
             <span class="kicker">START GUIDE</span>
 
-            <h2>
-                登録準備から、<br>
-                実際のスカウト業務まで。
-            </h2>
 
             <p>
                 しゅりっとプロダクション（しゅりプロ）の
@@ -245,7 +241,7 @@
 
             <p>
                 事前に希望するユーザーIDとアカウント名を
-                決めておいてください。
+                決めておいてください。バックステージ内の必要情報の登録も、運営の案内に従って進めてください。
             </p>
 
             <h3>アカウント名（表示名）のルール</h3>
@@ -321,7 +317,7 @@
 
             <div class="links">
                 <span
-                    data-link="backstageUrl"
+                    data-link="backstageRegistrationUrl"
                     data-label="バックステージを開く"
                 ></span>
             </div>
@@ -390,6 +386,8 @@
                     data-link="officialUrl"
                     data-label="公式TikTokアカウント"
                 ></span>
+                <span data-link="officialXUrl" data-label="公式X"></span>
+                <span data-link="officialHpUrl" data-label="公式HP（新規HP制作中）"></span>
             </div>
 
             <div class="note">
@@ -436,10 +434,8 @@
             </ol>
 
             <div class="links">
-                <span
-                    data-link="tagUrl"
-                    data-label="検索タグ参考シート"
-                ></span>
+                <span class="muted">スカウト検索タグ参考シートはDiscordサーバーから取得してください。</span>
+                <span data-link="discordUrl" data-label="Discordを開く"></span>
             </div>
 
             <div class="note">
@@ -458,6 +454,7 @@
             <h2>対象判定・送信履歴の確認</h2>
 
             <h3>① バックステージで対象判定を確認する</h3>
+            <div class="links"><span data-link="backstageUrl" data-label="バックステージを開く"></span></div>
 
             <ol>
 
@@ -500,9 +497,7 @@
             <h3>② スプレッドシートで送信履歴を確認する</h3>
 
             <p>
-                該当スプレッドシートから、
-                過去にスカウトDMを送信していないか
-                必ず確認してください。
+                Discordサーバーからトラッキングシートのリンク一覧を取得し、該当期間のシートを選択してください。過去にスカウトDMを送信していないか必ず確認してください。
             </p>
 
             <div class="tablewrap">
@@ -546,10 +541,8 @@
             </div>
 
             <div class="links">
-                <span
-                    data-link="historyUrl"
-                    data-label="送信履歴確認シート"
-                ></span>
+                <span class="muted">トラッキングシート（期間別）はDiscordサーバーから取得してください。</span>
+                <span data-link="discordUrl" data-label="Discordを開く"></span>
             </div>
 
             <div class="note danger">
@@ -603,11 +596,11 @@
                 </li>
 
                 <li>
-                    運営指定のスカウトDM文面を使用する。
+                    バックステージ内のスカウトDMテンプレートから選択する。
                 </li>
 
                 <li>
-                    バックステージからDMを送信する。
+                    送信先の名前を必ず文面に入れ、名前や送信先に間違いがないか確認してから、バックステージからDMを送信する。
                 </li>
 
                 <li>
@@ -615,8 +608,7 @@
                 </li>
 
                 <li>
-                    送信した相手のアカウントリンクを
-                    該当スプレッドシートに貼り付ける。
+                    Discordから取得したトラッキングシートの該当期間に、送信した相手のアカウントリンク、または @ より後ろのユーザーIDを貼り付ける。
                 </li>
 
             </ol>
@@ -641,23 +633,17 @@
 
             <div class="example-box">
 
-                アカウントリンク記入例<br>
-
-                https://www.tiktok.com/@sample_id
+                アカウントの記入方法（いずれかを貼り付け）<br>
+                URL： https://www.tiktok.com/@sample_id<br>
+                ユーザーID： sample_id<br>
+                貼り付け後、約1秒で自動変換されます。変換されたことを確認してください。
 
             </div>
 
             <div class="links">
 
-                <span
-                    data-link="historyUrl"
-                    data-label="送信アカウント記録シート"
-                ></span>
-
-                <span
-                    data-link="templateUrl"
-                    data-label="スカウトDM文面参考"
-                ></span>
+                <span class="muted">トラッキングシート（期間別）はDiscordサーバーから取得してください。</span>
+                <span data-link="discordUrl" data-label="Discordを開く"></span>
 
             </div>
 
@@ -675,6 +661,11 @@
             <span class="kicker">STEP 07 / DAILY REPORT</span>
 
             <h2>1日の送信実績を入力する</h2>
+
+            <div class="note danger">
+                <strong>初回作業前に担当者のプルダウンへ必ず自分の名前を追加してください。</strong>
+                <p>名前が登録されていないと担当者が不明になります。入力時は自分の名前を選択してください。</p>
+            </div>
 
             <p>
                 1日のスカウト業務が完了した後は、
@@ -765,10 +756,8 @@
             </div>
 
             <div class="links">
-                <span
-                    data-link="reportUrl"
-                    data-label="日次実績管理シート"
-                ></span>
+                <span class="muted">スカウト管理シート（日次実績）はDiscordサーバーから取得してください。</span>
+                <span data-link="discordUrl" data-label="Discordを開く"></span>
             </div>
 
         </section>
@@ -786,8 +775,7 @@
             <p>
                 スカウトDMに返信が来た際、
                 何と返信してよいか分からない場合は、
-                該当スプレッドシートの返信文参考欄を
-                ご確認ください。
+                Discordサーバーから「あるある質問集」を取得し、ご確認ください。
             </p>
 
             <p>
@@ -796,10 +784,8 @@
             </p>
 
             <div class="links">
-                <span
-                    data-link="replyUrl"
-                    data-label="返信文参考シート"
-                ></span>
+                <span class="muted">あるある質問集はDiscordサーバーから取得してください。</span>
+                <span data-link="discordUrl" data-label="Discordを開く"></span>
             </div>
 
             <h3>② 面談を希望された場合</h3>
@@ -844,7 +830,7 @@
 
                 <div class="linkrow">
 
-                    <strong>担当者 A</strong>
+                    <strong>船津</strong>
 
                     <span
                         data-link="meetAUrl"
@@ -855,7 +841,7 @@
 
                 <div class="linkrow">
 
-                    <strong>担当者 B</strong>
+                    <strong>新井</strong>
 
                     <span
                         data-link="meetBUrl"
@@ -910,13 +896,12 @@
             <h3>Discordサーバー参加時</h3>
 
             <p>
-                運営からの招待でサーバーへ参加し、
-                必ずルールを確認してください。
+                下記リンクからサーバーへ参加し、必ずロール付与ページとルールを確認してください。
             </p>
 
             <p>
                 指定されたリアクションを押すことで、
-                Carl-botより業務用ロールが付与されます。
+                Carl-botより業務用ロールが付与されます。ロール付与後、閲覧できるチャンネルが増えます。
             </p>
 
             <h3>運営からの連絡・アナウンスについて</h3>
@@ -953,7 +938,7 @@
             <div class="links">
                 <span
                     data-link="discordUrl"
-                    data-label="Discordを開く"
+                    data-label="Discordサーバーへ参加する"
                 ></span>
             </div>
 
@@ -968,10 +953,19 @@
             <h2>各種業務用リンク</h2>
 
             <p>
-                業務で使用する各種リンクをまとめています。
+                日常業務で使用する各種リンクをまとめています。公式HPは新規サイト制作中のため、今後URLを更新します。
             </p>
 
             <div id="resourceList" class="linklist"></div>
+            <h3>Discordサーバーから取得する資料</h3>
+            <ul>
+                <li>スカウト管理シート（日次実績）</li>
+                <li>トラッキングシート（期間別リンク一覧）</li>
+                <li>スカウトアカウントを探す際のタグ参考シート</li>
+                <li>あるある質問集</li>
+            </ul>
+            <p>上記の資料は本サイトに直接リンクを掲載していません。Discordサーバーでロール付与を完了してから、該当チャンネルで確認してください。</p>
+            <div class="links"><span data-link="discordUrl" data-label="Discordを開く"></span></div>
 
             <p class="muted">
                 リンクが未設定の場合は、
