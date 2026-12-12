@@ -17,9 +17,6 @@ const CONFIG = {
     "officialXUrl": "https://x.com/schritt_pro",
     "officialHpUrl": "https://itto-jinzai.com/schrittoproduction.office/",
     "iconUrl": "",
-    "meetAUrl": "https://meet.google.com/qnv-ptfp-dpq",
-    "meetBUrl": "https://meet.google.com/qvt-fuou-ugi",
-    "meetBackupUrl": "https://meet.google.com/rvw-wuhj-qkp",
     "discordUrl": "https://discord.gg/UekywKvMfA"
 };
 
@@ -48,18 +45,6 @@ const RESOURCES = [
     {
         "key": "iconUrl",
         "label": "選択用アイコン素材"
-    },
-    {
-        "key": "meetAUrl",
-        "label": "Google Meet / 船津"
-    },
-    {
-        "key": "meetBUrl",
-        "label": "Google Meet / 新井"
-    },
-    {
-        "key": "meetBackupUrl",
-        "label": "Google Meet / 予備リンク"
     },
     {
         "key": "discordUrl",
