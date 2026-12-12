@@ -45,10 +45,6 @@ const RESOURCES = [
     {
         "key": "iconUrl",
         "label": "選択用アイコン素材"
-    },
-    {
-        "key": "discordUrl",
-        "label": "Discordサーバー"
     }
 ];
 
